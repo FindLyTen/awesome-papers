@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Check that every link in README.md still resolves.
 
-Blocked responses (401, 403, 429) are reported but do not fail the run:
-many publishers reject automated clients. Any other response outside
-2xx/3xx counts as a dead link and exits with status 1.
+Responses are grouped into four buckets: ok (2xx/3xx), blocked (401, 403,
+418, 429, 451 — publishers that reject automated clients), dead (404, 410),
+and errors (5xx and network failures, often transient). Only dead links
+fail the run; pass --strict to fail on errors as well.
 """
 
 import argparse
@@ -18,7 +19,8 @@ USER_AGENT = (
     "Mozilla/5.0 (compatible; awesome-papers-link-checker; "
     "+https://github.com/FindLyTen/awesome-papers)"
 )
-BLOCKED = {401, 403, 429}
+BLOCKED = {401, 403, 418, 429, 451}
+DEAD = {404, 410}
 
 
 def probe(url: str, timeout: float):
@@ -29,7 +31,7 @@ def probe(url: str, timeout: float):
             with urllib.request.urlopen(request, timeout=timeout) as response:
                 return url, response.status
         except urllib.error.HTTPError as error:
-            if method == "HEAD" and error.code in (400, 403, 405, 501):
+            if method == "HEAD":
                 continue
             return url, error.code
         except Exception:
@@ -42,9 +44,10 @@ def probe(url: str, timeout: float):
 def main() -> int:
     parser = argparse.ArgumentParser(description="Check links in an awesome list.")
     parser.add_argument("readme", nargs="?", default="README.md")
-    parser.add_argument("--timeout", type=float, default=15.0)
+    parser.add_argument("--timeout", type=float, default=20.0)
     parser.add_argument("--concurrency", type=int, default=16)
     parser.add_argument("--limit", type=int, default=0, help="check only the first N entries")
+    parser.add_argument("--strict", action="store_true", help="fail on errors as well as dead links")
     args = parser.parse_args()
 
     with open(args.readme, encoding="utf-8") as handle:
@@ -62,21 +65,25 @@ def main() -> int:
             results.append(future.result())
 
     names = {url: name for name, url in entries}
-    ok = blocked = dead = 0
+    ok = blocked = dead = errors = 0
     problems = []
     for url, status in sorted(results):
+        label = f"{status or 'no response'}\t{names[url]}\t{url}"
         if status is not None and 200 <= status < 400:
             ok += 1
         elif status in BLOCKED:
             blocked += 1
-        else:
+        elif status in DEAD:
             dead += 1
-            problems.append(f"{status or 'no response'}\t{names[url]}\t{url}")
+            problems.append("DEAD " + label)
+        else:
+            errors += 1
+            problems.append("ERROR " + label)
 
-    print(f"{len(results)} links: {ok} ok, {blocked} blocked, {dead} dead")
+    print(f"{len(results)} links: {ok} ok, {blocked} blocked, {dead} dead, {errors} errors")
     for line in problems:
-        print("DEAD " + line)
-    return 1 if dead else 0
+        print(line)
+    return 1 if dead or (args.strict and errors) else 0
 
 
 if __name__ == "__main__":

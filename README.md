@@ -54,7 +54,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Google Research Publications](https://research.google/pubs/) — searchable publication catalogue across Google Research areas.
 - [Honda Research Institute](https://usa.honda-ri.com/) — publications on intelligent systems, robotics, and human-machine interaction.
 - [Huawei Noah's Ark Lab](https://www.noahlab.com.hk/en) — research teams and selected papers from Huawei's AI lab.
-- [IBM Research Publications](https://research.ibm.com/publications?tag=artificial-intelligence) — IBM papers filtered to artificial intelligence.
+- [IBM Research Publications](https://research.ibm.com/publications) — IBM research papers and technical reports across computing and AI.
 - [Intel Labs Publications](https://www.intel.com/content/www/us/en/research/publications.html) — publication catalogue from Intel Labs researchers.
 - [LG AI Research Publications](https://www.lgresearch.ai/publication/list) — searchable publication archive from LG AI Research.
 - [Meta AI Publications](https://ai.meta.com/results/?content_types%5B0%5D=publication) — AI papers with filters for topic and research area.
@@ -79,7 +79,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Sony AI Publications](https://ai.sony/publications) — research papers from Sony AI across areas including gaming, imaging, robotics, and scientific discovery.
 - [Spotify Research Publications](https://research.atspotify.com/?type=publications) — research papers on recommendation, personalization, music, and machine learning from Spotify.
 - [Stability AI Research Updates](https://stability.ai/news-updates?category=Research) — research papers, model studies, and research announcements from Stability AI.
-- [Tencent ARC Lab Publications](https://arc.tencent.com/zh/publications) — papers from Tencent ARC Lab, including conference and journal publications.
+- [Tencent ARC Lab Publications](https://arc.tencent.com/en/publications) — papers from Tencent ARC Lab, including conference and journal publications.
 - [Together AI Research](https://www.together.ai/research) — papers on inference, GPU kernels, model shaping, and agent systems.
 - [Toyota Research Institute](https://www.tri.global/) — research on automated driving, robotics, and machine-assisted cognition.
 - [Waymo Research](https://waymo.com/research/) — searchable autonomous-driving papers by topic and venue, alongside the Waymo Open Dataset.
@@ -345,7 +345,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Capital Economics](https://www.capitaleconomics.com/) — macroeconomic and market forecasts, proprietary data, and analysis for business and investors.
 - [DataTrek Research](https://datatrekresearch.com/) — market commentary and investment research using financial data, charts, and analysis.
 - [Gavekal Research](https://research.gavekal.com/) — macroeconomic, financial-market, and regional research, including dedicated Asia and China analysis.
-- [Rhodium Group](https://rhg.com/research/) — independent, data-driven research on economic policy, China, climate, and energy systems.
+- [Rhodium Group](https://rhg.com/) — independent, data-driven research on economic policy, China, climate, and energy systems.
 - [TS Lombard](https://www.globaldata.com/tslombard/) — global macro forecasts and geopolitical analysis for institutional investors.
 - [Variant Perception](https://www.variantperception.com/) — quantitative macro and investment research focused on economic cycles, market expectations, and asset allocation.
 - [Yardeni Research](https://yardeni.com/) — market and economic research, daily briefings, and a large library of charts and indicators.
@@ -384,7 +384,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [GLEIF](https://www.gleif.org/en/lei-data) — legal entity identifier records and ownership data.
 - [Goldman Sachs Global Investment Research](https://www.goldmansachs.com/what-we-do/research.html) — market, company, and macroeconomic research across equity, fixed-income, currency, and commodity markets.
 - [IDEAS/RePEc](https://ideas.repec.org/) — large searchable index of economics papers, working-paper series, journals, books, authors, and institutions.
-- [IMF Publications](https://www.imf.org/en/publications) — Working Papers, country reports, policy papers, and flagship economic and financial research.
+- [IMF Publications](https://www.imf.org/en/Publications) — Working Papers, country reports, policy papers, and flagship economic and financial research.
 - [J.P. Morgan Global Research](https://www.jpmorgan.com/insights/research) — market and economic analysis spanning currencies, commodities, equities, technology, real estate, and other sectors.
 - [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) — factor returns and portfolio datasets widely used in empirical asset-pricing research.
 - [McKinsey Global Institute Research](https://www.mckinsey.com/mgi/our-research/all-research) — economic and business research on productivity, technology, resources, labor, and global connections.
@@ -499,7 +499,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [SoilGrids](https://isric.org/explore/soilgrids/) — global gridded maps of soil properties at multiple depths; some API access options are temporarily paused.
 - [TRY Plant Trait Database](https://www.try-db.org/) — open plant trait data for ecology and macroecology.
 - [USDA Ag Data Commons](https://agdatacommons.nal.usda.gov/) — catalog and repository for publicly accessible datasets produced or supported by USDA research.
-- [USDA NASS Quick Stats](https://www.nass.usda.gov/Quick_Stats/) — query, visualize, and download U.S. agricultural statistics by commodity, geography, and year.
+- [USDA NASS Quick Stats](https://quickstats.nass.usda.gov/) — query, visualize, and download U.S. agricultural statistics by commodity, geography, and year.
 - [WoRMS](https://www.marinespecies.org/) — authoritative register of marine species names and taxonomy.
 
 ## Earth, ocean, and climate data
@@ -548,7 +548,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Global Solar Atlas](https://globalsolaratlas.info/) — solar resource maps and photovoltaic potential estimates.
 - [IEA Data and Statistics](https://www.iea.org/data-and-statistics) — international energy statistics and indicators covering supply, demand, prices, and emissions.
 - [IRENASTAT](https://pxweb.irena.org/pxweb/en/IRENASTAT/) — International Renewable Energy Agency query tool for renewable capacity, generation, finance, and heat statistics.
-- [National Laboratory of the Rockies Data Catalog](https://data.nlr.gov/) — searchable catalog of energy and engineering datasets produced or supported by the U.S. national laboratory.
+- [National Laboratory of the Rockies](https://www.nlr.gov/) — renewable-energy and materials research, datasets, and technical reports.
 - [OpenEI](https://openei.org/) — open energy datasets, information, and tools from NREL.
 - [U.S. Energy Information Administration Open Data](https://www.eia.gov/opendata/) — downloadable energy statistics and APIs covering fuels, electricity, prices, and energy markets.
 - [UNFCCC Greenhouse Gas Data Interface](https://di.unfccc.int/) — national greenhouse-gas inventory and emissions data submitted under the UN climate framework.
@@ -638,7 +638,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Endangered Languages Archive (ELAR)](https://elararchive.org/collections/) — searchable multimedia documentation collections for endangered languages.
 - [FrameNet](https://framenet.icsi.berkeley.edu/) — frame-semantic lexicon with annotated example sentences.
 - [Glottolog](https://glottolog.org/) — curated catalogue of the world's languages and language families, with a substantial bibliography of descriptive linguistics.
-- [Leipzig Corpora Collection](https://cls.wortschatz-leipzig.de/en) — multilingual text corpora and language statistics for corpus-linguistic research.
+- [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) — multilingual text corpora and language statistics for corpus-linguistic research.
 - [Lexibank](https://lexibank.clld.org/) — cross-linguistic word lists and comparative datasets.
 - [Linguistic Data Consortium Catalog](https://catalog.ldc.upenn.edu/) — searchable catalog of speech, text, and multimodal language datasets; access terms vary by collection.
 - [Open Language Archives Community (OLAC)](https://search.language-archives.org/) — federated discovery across archives of linguistic data and language documentation.
@@ -689,7 +689,7 @@ The list runs from the AI and computer-science research landscape, through marke
 ## Nuclear science and reactor data
 
 - [DOE Office of Nuclear Energy](https://www.energy.gov/ne) — U.S. nuclear-energy programmes, reports, and data.
-- [IAEA LiveChart of Nuclides](https://nds.iaea.org/relnsd/vcharthtml/) — interactive chart and evaluated data on nuclear structure, decay, and nuclide properties.
+- [IAEA LiveChart of Nuclides](https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html) — interactive chart and evaluated data on nuclear structure, decay, and nuclide properties.
 - [IAEA Nuclear Data Services](https://www-nds.iaea.org/) — nuclear reaction and structure data, including EXFOR and ENDF libraries.
 - [IAEA Power Reactor Information System](https://pris-stats.iaea.org/) — reactor status, operating history, capacity, and performance statistics compiled by the International Atomic Energy Agency.
 - [ICRP](https://www.icrp.org/) — radiation-protection recommendations and publications.
