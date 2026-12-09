@@ -235,6 +235,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [data.gov](https://data.gov/) — U.S. federal open data catalogue and APIs.
 - [DataCite](https://datacite.org/) — DOI registration agency for research data and other outputs.
 - [DataONE](https://www.dataone.org/) — federated access to environmental and earth-science data repositories.
+- [DHS Program](https://dhsprogram.com/) — demographic and health survey data across low- and middle-income countries.
 - [Dryad](https://datadryad.org/) — curated repository for data underlying published research.
 - [EU Open Data Portal](https://data.europa.eu/) — European Union open data catalogue and APIs.
 - [FAIRsharing](https://fairsharing.org/) — curated registry of data standards, databases, and policies.
@@ -290,6 +291,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Ollama Library](https://ollama.com/library) — local model catalogue with quantization tags and manifests.
 - [OpenRouter](https://openrouter.ai/models) — catalogue of hosted models with pricing, context, and provider metadata.
 - [OpenXLab](https://openxlab.org.cn/) — open platform for sharing and searching AI models, datasets, and applications.
+- [Qwen](https://qwenlm.github.io/) — model releases, technical reports, and benchmarks from the Qwen team.
 - [Replicate](https://replicate.com/) — hosted catalogue of models and inference APIs.
 - [SEA-LION](https://sea-lion.ai/) — open multilingual model family and research project focused on Southeast Asian languages, datasets, and benchmarks.
 - [Together AI Models](https://www.together.ai/models) — catalogue of open models with context, pricing, and serving options.
@@ -391,10 +393,14 @@ The list runs from the AI and computer-science research landscape, through marke
 ## Mathematics and statistics
 
 - [arXiv — Statistics (math.ST)](https://arxiv.org/list/math.ST/recent) — recent preprints on mathematical statistics, including statistical theory and methods.
+- [CRAN Task Views](https://cran.r-project.org/web/views/) — curated package lists by statistical topic.
 - [DLMF](https://dlmf.nist.gov/) — NIST Digital Library of Mathematical Functions with formulas and references.
 - [EuDML](https://eudml.org/) — European Digital Mathematics Library of journals and proceedings.
 - [Journal of Statistical Software](https://www.jstatsoft.org/) — open-access papers on statistical methods and software, with code and supplementary materials.
+- [Lean mathlib](https://leanprover-community.github.io/mathlib4_docs/) — documentation for the community library of formalized mathematics.
+- [MathOverflow](https://mathoverflow.net/) — research-level mathematics questions and answers.
 - [MathWorld](https://mathworld.wolfram.com/) — reference encyclopedia of mathematical definitions and results.
+- [Metamath](https://us.metamath.org/) — formal proof database with machine-verified theorems.
 - [OEIS](https://oeis.org/) — searchable encyclopedia of integer sequences with references and formulas.
 - [Project Euclid](https://projecteuclid.org/) — platform for journals and books in mathematics and statistics, including open-access publications.
 - [The R Journal](https://journal.r-project.org/) — peer-reviewed open-access journal on R packages, statistical computing, and reproducible applications.
@@ -415,6 +421,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/) — infrared and submillimetre sky-survey data archives.
 - [Particle Data Group](https://pdg.lbl.gov/) — reviewed particle properties, masses, and lifetimes.
 - [SDSS](https://www.sdss.org/) — sky-survey data releases and documentation from the Sloan Digital Sky Survey.
+- [VizieR](https://vizier.cds.unistra.fr/) — catalogue service for astronomical data and surveys.
 
 ## Chemistry, materials, and drug discovery
 
@@ -430,6 +437,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Materials Project](https://materialsproject.org/) — searchable open database of computed properties for known and predicted materials.
 - [NIST Chemistry WebBook](https://webbook.nist.gov/chemistry/) — reference thermochemical, spectral, and thermophysical data for compounds and reactions.
 - [NOMAD Laboratory](https://nomad-lab.eu/nomad-lab/) — infrastructure for organizing, analyzing, sharing, and discovering materials-science research data.
+- [Open Reaction Database](https://open-reaction-database.org/) — open schema and data for chemical reaction records.
 
 ## Biology, genomics, and medicine
 
@@ -513,6 +521,7 @@ The list runs from the AI and computer-science research landscape, through marke
 ## Energy and emissions data
 
 - [Carbon Monitor](https://carbonmonitor.org/) — near-real-time estimates of daily fossil-fuel CO₂ emissions by country and economic sector.
+- [Climate TRACE](https://climatetrace.org/) — facility-level greenhouse-gas emissions estimates from satellite and other data.
 - [Climate TRACE Data](https://climatetrace.org/data) — downloadable greenhouse-gas emissions estimates and geospatial data by facility, sector, and region.
 - [Ember Yearly Electricity Data](https://ember-energy.org/data/yearly-electricity-data/) — country-level electricity generation, capacity, and emissions data for power-sector analysis.
 - [Energy Institute Statistical Review](https://www.energyinst.org/statistical-review) — world energy production, consumption, and emissions statistics.
@@ -520,6 +529,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [ENTSOG Transparency Platform](https://transparency.entsog.eu/) — European gas transmission, flow, and capacity data.
 - [Global Carbon Atlas](https://globalcarbonatlas.org/) — maps and datasets on fossil-fuel and land-use carbon emissions and the global carbon cycle.
 - [Global Energy Monitor](https://globalenergymonitor.org/) — research trackers and project-level data on coal, gas, renewables, steel, and other energy infrastructure.
+- [Global Solar Atlas](https://globalsolaratlas.info/) — solar resource maps and photovoltaic potential estimates.
 - [IEA Data and Statistics](https://www.iea.org/data-and-statistics) — international energy statistics and indicators covering supply, demand, prices, and emissions.
 - [IRENASTAT](https://pxweb.irena.org/pxweb/en/IRENASTAT/) — International Renewable Energy Agency query tool for renewable capacity, generation, finance, and heat statistics.
 - [National Laboratory of the Rockies Data Catalog](https://data.nlr.gov/) — searchable catalog of energy and engineering datasets produced or supported by the U.S. national laboratory.
@@ -539,6 +549,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [ICPSR](https://www.icpsr.umich.edu/sites/ICPSR/find-data) — archive of social and behavioral science datasets across economics, education, health, politics, and other subjects.
 - [IPUMS International](https://www.ipums.org/projects/ipums-international) — harmonized census and survey microdata for population, social-science, and health research.
 - [Latinobarómetro](https://www.latinobarometro.org/) — public-opinion survey data across Latin America.
+- [Numbeo](https://www.numbeo.com/cost-of-living/) — crowdsourced cost-of-living and quality-of-life indicators.
 - [OECD Data Explorer](https://data-explorer.oecd.org/) — searchable international statistics on economies, society, education, health, trade, and public policy.
 - [Our World in Data](https://ourworldindata.org/) — research, articles, interactive data explorers, and open datasets on global health, poverty, energy, education, environment, and other topics.
 - [Pew Research Center](https://www.pewresearch.org/) — survey research and reports on public opinion, media, and society.
@@ -554,8 +565,10 @@ The list runs from the AI and computer-science research landscape, through marke
 - [BAILII](https://www.bailii.org/) — British and Irish legal information with case and statute search.
 - [Cornell Legal Information Institute (LII)](https://www.law.cornell.edu/) — public legal reference and research resources, including U.S. statutes, regulations, cases, and the Wex legal encyclopedia.
 - [CourtListener](https://www.courtlistener.com/) — free legal research portal with U.S. court opinions, dockets, judges, citation data, and oral arguments in the RECAP archive.
+- [CURIA](https://curia.europa.eu/) — case law of the Court of Justice of the European Union.
 - [EUR-Lex](https://eur-lex.europa.eu/) — official access to European Union treaties, legislation, case law, and related legal documents.
 - [HUDOC](https://hudoc.echr.coe.int/eng) — European Court of Human Rights judgments, decisions, communicated cases, and legal summaries.
+- [ICSID](https://icsid.worldbank.org/) — investment-arbitration cases, awards, and procedural documents.
 - [International Court of Justice](https://www.icj-cij.org/) — judgments, advisory opinions, and case documents.
 - [International Criminal Court](https://www.icc-cpi.int/) — case records, judgments, and legal texts from the ICC.
 - [Law Archive on OSF](https://osf.io/preprints/lawarchive) — open preprint archive for legal scholarship.
@@ -563,6 +576,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [UK Legislation](https://www.legislation.gov.uk/) — official, searchable UK primary and secondary legislation, including amended and historical texts.
 - [UN Treaty Collection](https://treaties.un.org/) — UN treaty series with ratification and status records.
 - [WorldLII](https://www.worldlii.org/) — global network of legal information institutes for case law and legislation.
+- [WTO Dispute Settlement](https://www.wto.org/english/tratop_e/dispu_e/dispu_e.htm) — dispute records, panel reports, and rulings.
 
 ## Education research and assessment
 
@@ -583,6 +597,8 @@ The list runs from the AI and computer-science research landscape, through marke
 ## Psychology and behavioral science
 
 - [BrainMap](https://brainmap.org/) — coordinate-based database for meta-analysis of functional neuroimaging.
+- [Cognitive Atlas](https://www.cognitiveatlas.org/) — ontology of cognitive processes linked to tasks and brain regions.
+- [Cognitive Science Society](https://cognitivesciencesociety.org/) — conference and journal resources for cognitive science research.
 - [Journal of Cognition](https://journalofcognition.org/) — open-access journal for cognitive psychology research.
 - [Journal of Open Psychology Data](https://openpsychologydata.metajnl.com/) — peer-reviewed data papers sharing psychological datasets.
 - [Neurosynth](https://neurosynth.org/) — meta-analytic maps synthesized from neuroimaging studies.
@@ -590,6 +606,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Open Psychometrics](https://openpsychometrics.org/) — openly available psychological scales and raw survey data.
 - [PsyArXiv](https://www.psyarxiv.org/) — moderated preprint service for psychology and related behavioral-science areas.
 - [PsychArchives](https://psycharchives.org/) — research repository for psychology articles, preprints, data, code, tests, and other research materials.
+- [Psychological Science Accelerator](https://psysciacc.org/) — distributed replication studies across laboratories worldwide.
 
 ## Linguistics and language resources
 
@@ -623,7 +640,9 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Gallica](https://gallica.bnf.fr/) — digitized books, maps, and periodicals from the Bibliothèque nationale de France.
 - [HathiTrust](https://www.hathitrust.org/) — digitized library corpus for text and book-history research.
 - [iDAI.objects Arachne](https://arachne.dainst.org/) — searchable object and image database from the German Archaeological Institute and the University of Cologne.
+- [National Archives Catalog](https://catalog.archives.gov/) — descriptions and digitized records from U.S. federal archives.
 - [NYPL Digital Collections](https://digitalcollections.nypl.org/) — digitized maps, photographs, manuscripts, and print material.
+- [Old Bailey Online](https://www.oldbaileyonline.org/) — proceedings of London's criminal court, 1674–1913.
 - [Open Context](https://opencontext.org/) — open-access archaeological and heritage datasets with linked records and persistent citations.
 - [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/) — Tufts digital library of classical texts and related humanities resources; newer Greek and Latin text editions are available through the [Scaife Viewer](https://scaife.perseus.org/).
 
@@ -635,18 +654,22 @@ The list runs from the AI and computer-science research landscape, through marke
 - [FAA](https://www.faa.gov/) — U.S. aviation regulations, safety data, and research reports.
 - [FHWA Highway Statistics](https://www.fhwa.dot.gov/policyinformation/statistics.cfm) — U.S. highway, vehicle, travel, finance, and safety statistics from the Federal Highway Administration.
 - [ICAO](https://www.icao.int/) — international civil-aviation standards, statistics, and publications.
+- [International Maritime Organization](https://www.imo.org/) — shipping regulation, safety, and environmental publications.
 - [NASA Technical Reports Server](https://ntrs.nasa.gov/) — searchable NASA research reports, papers, patents, images, and other scientific and technical information.
 - [NTSB CAROL](https://my.ntsb.gov/) — searchable U.S. transportation safety investigations and recommendations across aviation and other modes.
 - [OpenFlights](https://openflights.org/) — open datasets of airline routes, airports, and flight times.
 - [OurAirports](https://ourairports.com/data/) — open datasets of airports, runways, and navigation aids.
 - [TRID](https://trid.trb.org/) — bibliographic database of published and ongoing transportation research across modes and disciplines.
+- [UIC](https://uic.org/) — railway standards, statistics, and research publications.
 
 ## Nuclear science and reactor data
 
+- [DOE Office of Nuclear Energy](https://www.energy.gov/ne) — U.S. nuclear-energy programmes, reports, and data.
 - [IAEA LiveChart of Nuclides](https://nds.iaea.org/relnsd/vcharthtml/) — interactive chart and evaluated data on nuclear structure, decay, and nuclide properties.
 - [IAEA Nuclear Data Services](https://www-nds.iaea.org/) — nuclear reaction and structure data, including EXFOR and ENDF libraries.
 - [IAEA Power Reactor Information System](https://pris-stats.iaea.org/) — reactor status, operating history, capacity, and performance statistics compiled by the International Atomic Energy Agency.
 - [International Nuclear Information System](https://inis.iaea.org/advanced_search) — IAEA bibliographic search across nuclear science, engineering, safety, applications, and policy literature.
+- [ITER](https://www.iter.org/) — fusion-reactor project documentation and technical reports.
 - [JANIS](https://www.oecd-nea.org/janis/) — nuclear data display and analysis tool from the OECD NEA.
 - [National Nuclear Data Center Databases](https://www.nndc.bnl.gov/databases/) — evaluated nuclear structure, decay, reaction, and radiation data and related tools.
 - [NNDC ENDF](https://www.nndc.bnl.gov/endf/) — evaluated nuclear data files maintained by the U.S. Nuclear Data Center.
@@ -658,12 +681,14 @@ The list runs from the AI and computer-science research landscape, through marke
 
 - [3GPP](https://www.3gpp.org/specifications-technologies) — mobile-network specifications and release documentation.
 - [EPO Open Patent Services](https://www.epo.org/en/searching-for-patents/data/web-services/ops) — programmatic access to EPO patent bibliographic and legal data.
+- [EPO Publication Server](https://data.epo.org/publication-server/) — bulk access to European patent publications and full text.
 - [Espacenet](https://worldwide.espacenet.com/) — European Patent Office search across worldwide patent documents, families, and legal status.
 - [Google Patents](https://patents.google.com/) — patent search with full-text retrieval, citation graphs, and family data across national offices.
 - [IEEE Standards](https://standards.ieee.org/) — standards development and catalogue across engineering domains.
 - [IETF RFC Editor](https://www.rfc-editor.org/) — canonical archive of Internet standards and protocol specification documents.
 - [ISO](https://www.iso.org/standards.html) — international standards catalogue with abstracts and status.
 - [ITU](https://www.itu.int/) — telecommunication standards, statistics, and publications.
+- [J-PlatPat](https://www.j-platpat.inpit.go.jp/) — Japanese patent, utility model, and trademark search.
 - [NIST Publications](https://www.nist.gov/publications) — searchable measurement-science publications, technical reports, and reference data from NIST.
 - [PATSTAT](https://www.epo.org/en/searching-for-patents/business/patstat) — EPO bibliographic and legal-status patent database used for innovation research; licensed access.
 - [Unicode Consortium](https://www.unicode.org/) — character encoding standards, data, and technical reports.
