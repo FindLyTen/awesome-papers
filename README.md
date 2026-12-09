@@ -1,6 +1,6 @@
 # Awesome Papers
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE) [![Lint](https://github.com/FindLyTen/awesome-papers/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/FindLyTen/awesome-papers/actions/workflows/lint.yml)
 
 A curated, non-exhaustive directory of research sources: labs and publication pages, papers and preprints, venues, paper-discovery tools, datasets, benchmarks, market intelligence, and domain-specific data across AI and many other fields. Portals mix peer-reviewed papers with preprints, reports, datasets, and research posts; publication venues and discipline-specific resources are listed separately.
 

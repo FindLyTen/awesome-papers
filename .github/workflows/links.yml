@@ -1,0 +1,21 @@
+name: Links
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Check only the first N entries (0 = all)"
+        required: false
+        default: "0"
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links
+        run: python scripts/check_links.py --concurrency 24 --limit "${{ inputs.limit }}"

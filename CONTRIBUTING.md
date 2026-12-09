@@ -37,6 +37,14 @@ Paywalled and partially paywalled sources are fine when the public catalogue, se
 
 When you touch an entry, open the link and confirm it still resolves to the source rather than to a redirect chain or an error page. A pull request that only fixes a URL is welcome.
 
+To sweep the whole file:
+
+```bash
+python scripts/check_links.py
+```
+
+The script probes every URL concurrently and reports dead links. Publishers that reject automated clients (401, 403, 429) are listed as blocked rather than dead, so they do not fail the run. A manual `Links` workflow in Actions runs the same check.
+
 ## Running the checks
 
 ```bash
