@@ -61,7 +61,7 @@ def main() -> int:
         for future in concurrent.futures.as_completed(futures):
             results.append(future.result())
 
-    names = dict(entries)
+    names = {url: name for name, url in entries}
     ok = blocked = dead = 0
     problems = []
     for url, status in sorted(results):

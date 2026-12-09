@@ -215,6 +215,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Google Scholar](https://scholar.google.com/) — broad search across scholarly literature and citations.
 - [Internet Archive Scholar](https://scholar.archive.org/) — full-text search over preserved scholarly web content.
 - [Litmaps](https://www.litmaps.com/about/for-researchers) — citation-network maps for finding relevant papers and tracking new research.
+- [OpenAIRE](https://www.openaire.eu/) — open-science graph of publications, datasets, and projects.
 - [OpenAIRE EXPLORE](https://explore.openaire.eu/) — open research search across linked publications, datasets, software, organizations, and grants.
 - [OpenAlex](https://openalex.org/) — open catalogue of research works, authors, institutions, and venues.
 - [Oxford University Research Archive — AI collection](https://ora.ox.ac.uk/collections/ai) — Oxford research outputs on AI, including papers, preprints, and working papers.
@@ -319,16 +320,21 @@ The list runs from the AI and computer-science research landscape, through marke
 
 ### Geopolitical, sanctions, and cyber-risk research
 
+- [Bellingcat](https://www.bellingcat.com/) — open-source investigative reporting with documented methods and datasets.
 - [Control Risks Insights](https://www.controlrisks.com/our-thinking) — analysis and briefings on geopolitical, security, compliance, and operational risks.
+- [EU DisinfoLab](https://www.disinfo.eu/) — research on disinformation networks and coordination.
 - [EU Sanctions Map](https://www.sanctionsmap.eu/) — interactive map of EU restrictive measures by country.
 - [Eurasia Group](https://www.eurasiagroup.net/) — political-risk analysis and geopolitical research for companies, investors, and public-sector decision-makers.
 - [Graphika Reports](https://www.graphika.com/reports) — network analysis and research on online influence operations, digital threats, and information ecosystems.
 - [Kharon](https://www.kharon.com/about) — risk-intelligence data and analysis on sanctions, export controls, financial crime, forced labor, and supply-chain exposure.
+- [OCCRP](https://www.occrp.org/) — cross-border investigative reporting and leaked-record archives.
 - [OFAC Sanctions List Service](https://sanctionslist.ofac.treas.gov/) — official U.S. Treasury sanctions lists and updates.
 - [OpenSanctions](https://www.opensanctions.org/) — consolidated sanctions, PEP, and watchlist data for screening.
 - [RANE Worldview](https://worldview.ranenetwork.com/) — geopolitical intelligence and forecasts, continuing the Stratfor Worldview service.
 - [Recorded Future Insikt Group](https://www.recordedfuture.com/research/insikt-group) — analyst research on cyber threats, state-sponsored activity, criminal networks, and geopolitical risk.
 - [S-RM Insights](https://www.s-rminform.com/insights) — research and briefings on cyber security, corporate investigations, strategic intelligence, and global risk.
+- [SIPRI](https://www.sipri.org/) — arms transfers, military expenditure, and conflict data.
+- [UCDP](https://ucdp.uu.se/) — organized-violence event and fatality datasets.
 - [Verisk Maplecroft Insights](https://www.maplecroft.com/resources/insights/) — country, political, climate, human-rights, and supply-chain risk analysis and data.
 
 ### Macro and financial-market research
@@ -367,6 +373,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [BIS Data Portal](https://data.bis.org/) — international banking, credit, debt, exchange-rate, and other statistics from the Bank for International Settlements.
 - [BIS Working Papers](https://www.bis.org/publications?series%5B0%5D=BIS+Working+Paper) — research from the Bank for International Settlements on banking, financial markets, monetary policy, and the global economy.
 - [BlackRock Investment Institute](https://www.blackrock.com/corporate/insights/blackrock-investment-institute/insights) — investment outlooks, market commentary, and long-term portfolio research.
+- [CEPR Discussion Papers](https://cepr.org/publications/discussion-papers) — economics discussion papers and policy reports.
 - [CFTC Commitments of Traders](https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm) — weekly and historical positions data for futures and options markets, with search and download tools.
 - [Companies House](https://find-and-update.company-information.service.gov.uk/) — UK company filings, accounts, and officer records.
 - [Damodaran Online](https://pages.stern.nyu.edu/~adamodar/) — equity risk premiums, valuation inputs, and industry datasets.
@@ -386,6 +393,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [NBER Working Papers](https://www.nber.org/papers) — preliminary research by NBER affiliates across economics, finance, labor, health, and related fields.
 - [New York Fed Markets Data Hub](https://www.newyorkfed.org/markets/data-hub) — reference rates, open-market operations, securities holdings, and other U.S. money-market data.
 - [Office of Financial Research](https://www.financialresearch.gov/) — U.S. financial-stability data and working papers.
+- [OpenBB](https://openbb.co/) — open-source research platform with market and fundamental data connectors.
 - [OpenCorporates](https://opencorporates.com/) — company registration data aggregated across jurisdictions.
 - [QuantConnect](https://www.quantconnect.com/) — open backtesting platform with market and fundamental data.
 - [SEC EDGAR Search](https://www.sec.gov/edgar/search/) — primary-source filings and company disclosures for financial and corporate research.
@@ -420,6 +428,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [NASA Exoplanet Archive](https://exoplanet.ipac.caltech.edu/) — searchable catalog and analysis tools for confirmed and candidate exoplanets and related observations.
 - [NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/) — infrared and submillimetre sky-survey data archives.
 - [Particle Data Group](https://pdg.lbl.gov/) — reviewed particle properties, masses, and lifetimes.
+- [Planck Legacy Archive](https://pla.esac.esa.int/) — cosmic-microwave-background data products from Planck.
 - [SDSS](https://www.sdss.org/) — sky-survey data releases and documentation from the Sloan Digital Sky Survey.
 - [VizieR](https://vizier.cds.unistra.fr/) — catalogue service for astronomical data and surveys.
 
@@ -445,6 +454,8 @@ The list runs from the AI and computer-science research landscape, through marke
 - [cBioPortal](https://www.cbioportal.org/) — explore, visualize, and analyze cancer genomics datasets from published studies.
 - [CDC WONDER](https://wonder.cdc.gov/) — U.S. public-health data query system for mortality, disease, environmental, and population statistics.
 - [ClinicalTrials.gov](https://clinicaltrials.gov/) — registry and results database for clinical research studies conducted around the world.
+- [ClinicalTrials.gov API](https://clinicaltrials.gov/data-api/about-api) — structured access to trial registrations and results.
+- [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) — clinical interpretations of genomic variants.
 - [DepMap Portal](https://depmap.org/portal/) — cancer cell-line dependency, molecular profiling, and perturbation data with interactive analysis and downloads.
 - [ECDC Surveillance Atlas](https://www.ecdc.europa.eu/en/surveillance-atlas-infectious-diseases) — European infectious-disease surveillance maps, charts, and country-level data.
 - [EMBL-EBI Resources](https://www.ebi.ac.uk/) — entry point to European bioinformatics databases and tools for molecular biology, genomics, proteins, and related research.
@@ -472,12 +483,14 @@ The list runs from the AI and computer-science research landscape, through marke
 
 ## Ecology, biodiversity, and agriculture
 
+- [AlgaeBase](https://www.algaebase.org/) — taxonomic and distribution data for algae.
 - [EarthChem](https://earthchem.org/) — discovery and publication portal for geochemical samples, analytical data, and Earth-science resources.
 - [eBird Status and Trends](https://science.ebird.org/en/atlasnc/status-and-trends) — modeled bird ranges, abundance, and population trends, with visualizations and data products.
 - [FAOSTAT](https://www.fao.org/faostat/en/#data) — FAO statistics on food, agriculture, trade, land use, forestry, and food security across countries and regions.
 - [FishBase](https://www.fishbase.se/) — species information on fish biology, ecology, and distribution.
 - [FoodData Central](https://fdc.nal.usda.gov/) — USDA food composition database with nutrient profiles and downloadable data for nutrition research.
 - [GBIF Occurrence Search](https://www.gbif.org/occurrence/search) — global biodiversity records for studying where species have been observed.
+- [Global Fishing Watch](https://globalfishingwatch.org/) — vessel tracking data and maps of fishing activity.
 - [Global Forest Watch Open Data Portal](https://data.globalforestwatch.org/) — forest change, land use, conservation, and related geospatial datasets.
 - [Movebank](https://www.movebank.org/) — repository of animal tracking and movement data.
 - [Ocean Biodiversity Information System](https://obis.org/) — global discovery and access point for marine species occurrence records and biodiversity data.
@@ -487,6 +500,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [TRY Plant Trait Database](https://www.try-db.org/) — open plant trait data for ecology and macroecology.
 - [USDA Ag Data Commons](https://agdatacommons.nal.usda.gov/) — catalog and repository for publicly accessible datasets produced or supported by USDA research.
 - [USDA NASS Quick Stats](https://www.nass.usda.gov/Quick_Stats/) — query, visualize, and download U.S. agricultural statistics by commodity, geography, and year.
+- [WoRMS](https://www.marinespecies.org/) — authoritative register of marine species names and taxonomy.
 
 ## Earth, ocean, and climate data
 
@@ -501,6 +515,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [HydroSHEDS](https://www.hydrosheds.org/) — global hydrography, river network, watershed, and hydrological datasets for research and GIS.
 - [NASA Earthdata Search](https://search.earthdata.nasa.gov/) — discovery and access portal for NASA Earth-observation data across climate, atmosphere, oceans, land, and other Earth-science areas.
 - [NASA GES DISC](https://disc.gsfc.nasa.gov/) — NASA Earth-science data archive and analysis tools.
+- [NASA Worldview](https://worldview.earthdata.nasa.gov/) — interactive browse of near-real-time satellite imagery.
 - [Natural Earth](https://www.naturalearthdata.com/) — public-domain vector and raster map data at multiple scales.
 - [NOAA NCEI Data Search](https://www.ncei.noaa.gov/access/search/) — searchable archive of historical weather, climate, ocean, and environmental data from NOAA.
 - [NOAA World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) — quality-controlled historical and contemporary ocean profile measurements for climate and marine research.
@@ -514,6 +529,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [SeaDataNet](https://www.seadatanet.org/) — European discovery and access infrastructure for oceanographic datasets and marine metadata.
 - [USGODAE Argo Data Browser](https://usgodae.org/cgi-bin/argo_select.html) — access to global temperature-salinity profile data from Argo floats, including delayed-mode records.
 - [USGS EarthExplorer](https://earthexplorer.usgs.gov/) — search and download portal for USGS remote-sensing imagery.
+- [USGS Landsat Missions](https://www.usgs.gov/landsat-missions) — Landsat mission data access and technical documentation.
 - [USGS Science Data Catalog](https://data.usgs.gov/datacatalog/) — discovery portal for U.S. Geological Survey research and monitoring datasets.
 - [WorldClim](https://www.worldclim.org/) — gridded historical and future climate data for ecological modeling.
 - [WorldPop](https://www.worldpop.org/) — gridded population, age, and sex estimates for demographic, health, and humanitarian research.
@@ -540,6 +556,7 @@ The list runs from the AI and computer-science research landscape, through marke
 ## Social sciences, policy, and surveys
 
 - [AEA Data and Code Repository](https://www.icpsr.umich.edu/sites/aea/home) — replication data and code associated with American Economic Association publications.
+- [Afrobarometer](https://www.afrobarometer.org/) — public-opinion survey data across Africa.
 - [Afrobarometer Data](https://www.afrobarometer.org/data/) — public opinion survey datasets on democracy, governance, livelihoods, and other issues across Africa.
 - [Arab Barometer](https://www.arabbarometer.org/) — survey data on attitudes and governance in the Arab world.
 - [CESSDA Data Catalogue](https://www.cessda.eu/Tools/Data-Catalogue) — search metadata for European social-science collections across countries, methods, and study periods.
@@ -558,16 +575,19 @@ The list runs from the AI and computer-science research landscape, through marke
 - [V-Dem Dataset](https://www.v-dem.net/data/the-v-dem-dataset/) — downloadable indicators and codebooks for comparative research on democracy and political institutions.
 - [World Bank Microdata Library](https://microdata.worldbank.org/home/) — catalog of survey and research datasets from the World Bank and partner organizations.
 - [World Bank Open Data](https://data.worldbank.org/) — country-level indicators on development, population, environment, health, and the economy.
+- [World Values Survey](https://www.worldvaluessurvey.org/) — cross-national survey data on values and beliefs.
 - [World Values Survey Data and Documentation](https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp) — downloadable international survey data on values, beliefs, and social change.
 
 ## Law and legal scholarship
 
+- [AfricanLII](https://africanlii.org/) — African case law and legislation through the LII network.
 - [BAILII](https://www.bailii.org/) — British and Irish legal information with case and statute search.
 - [Cornell Legal Information Institute (LII)](https://www.law.cornell.edu/) — public legal reference and research resources, including U.S. statutes, regulations, cases, and the Wex legal encyclopedia.
 - [CourtListener](https://www.courtlistener.com/) — free legal research portal with U.S. court opinions, dockets, judges, citation data, and oral arguments in the RECAP archive.
 - [CURIA](https://curia.europa.eu/) — case law of the Court of Justice of the European Union.
 - [EUR-Lex](https://eur-lex.europa.eu/) — official access to European Union treaties, legislation, case law, and related legal documents.
 - [HUDOC](https://hudoc.echr.coe.int/eng) — European Court of Human Rights judgments, decisions, communicated cases, and legal summaries.
+- [ICRC IHL Databases](https://ihl-databases.icrc.org/) — international humanitarian law treaties, cases, and national practice.
 - [ICSID](https://icsid.worldbank.org/) — investment-arbitration cases, awards, and procedural documents.
 - [International Court of Justice](https://www.icj-cij.org/) — judgments, advisory opinions, and case documents.
 - [International Criminal Court](https://www.icc-cpi.int/) — case records, judgments, and legal texts from the ICC.
@@ -599,10 +619,12 @@ The list runs from the AI and computer-science research landscape, through marke
 - [BrainMap](https://brainmap.org/) — coordinate-based database for meta-analysis of functional neuroimaging.
 - [Cognitive Atlas](https://www.cognitiveatlas.org/) — ontology of cognitive processes linked to tasks and brain regions.
 - [Cognitive Science Society](https://cognitivesciencesociety.org/) — conference and journal resources for cognitive science research.
+- [Human Connectome Project](https://www.humanconnectome.org/) — neuroimaging and behavioral data on brain connectivity.
 - [Journal of Cognition](https://journalofcognition.org/) — open-access journal for cognitive psychology research.
 - [Journal of Open Psychology Data](https://openpsychologydata.metajnl.com/) — peer-reviewed data papers sharing psychological datasets.
 - [Neurosynth](https://neurosynth.org/) — meta-analytic maps synthesized from neuroimaging studies.
 - [NeuroVault](https://neurovault.org/) — repository of unthresholded statistical maps from neuroimaging studies.
+- [NIMH Data Archive](https://nda.nih.gov/) — shared mental-health research data with controlled access.
 - [Open Psychometrics](https://openpsychometrics.org/) — openly available psychological scales and raw survey data.
 - [PsyArXiv](https://www.psyarxiv.org/) — moderated preprint service for psychology and related behavioral-science areas.
 - [PsychArchives](https://psycharchives.org/) — research repository for psychology articles, preprints, data, code, tests, and other research materials.
@@ -634,6 +656,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [ARIADNE Portal](https://portal.ariadne-infrastructure.eu/) — cross-project search over archaeological reports, papers, datasets, sites, monuments, and artefacts.
 - [Chronicling America](https://www.loc.gov/collections/chronicling-america/about-this-collection/) — Library of Congress collection of digitized historic U.S. newspapers and research guides.
 - [DARIAH-EU](https://www.dariah.eu/) — European research infrastructure supporting digital research in the arts and humanities.
+- [David Rumsey Map Collection](https://www.davidrumsey.com/) — digitized historical maps and atlases.
 - [The Digital Archaeological Record (tDAR)](https://core.tdar.org/) — digital repository for archaeological reports, datasets, documents, and research collections.
 - [eHRAF World Cultures](https://ehrafworldcultures.yale.edu/cultures) — ethnographic source collection for cross-cultural research; access may depend on institutional subscription.
 - [Europeana](https://www.europeana.eu/) — aggregated digitized collections from European cultural heritage institutions.
@@ -645,6 +668,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Old Bailey Online](https://www.oldbaileyonline.org/) — proceedings of London's criminal court, 1674–1913.
 - [Open Context](https://opencontext.org/) — open-access archaeological and heritage datasets with linked records and persistent citations.
 - [Perseus Digital Library](https://www.perseus.tufts.edu/hopper/) — Tufts digital library of classical texts and related humanities resources; newer Greek and Latin text editions are available through the [Scaife Viewer](https://scaife.perseus.org/).
+- [UNESCO World Heritage Centre](https://whc.unesco.org/) — heritage site records, nomination documents, and conservation reports.
 
 ## Transportation and aerospace research
 
@@ -668,6 +692,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [IAEA LiveChart of Nuclides](https://nds.iaea.org/relnsd/vcharthtml/) — interactive chart and evaluated data on nuclear structure, decay, and nuclide properties.
 - [IAEA Nuclear Data Services](https://www-nds.iaea.org/) — nuclear reaction and structure data, including EXFOR and ENDF libraries.
 - [IAEA Power Reactor Information System](https://pris-stats.iaea.org/) — reactor status, operating history, capacity, and performance statistics compiled by the International Atomic Energy Agency.
+- [ICRP](https://www.icrp.org/) — radiation-protection recommendations and publications.
 - [International Nuclear Information System](https://inis.iaea.org/advanced_search) — IAEA bibliographic search across nuclear science, engineering, safety, applications, and policy literature.
 - [ITER](https://www.iter.org/) — fusion-reactor project documentation and technical reports.
 - [JANIS](https://www.oecd-nea.org/janis/) — nuclear data display and analysis tool from the OECD NEA.
