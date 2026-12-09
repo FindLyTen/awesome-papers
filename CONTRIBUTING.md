@@ -1,4 +1,4 @@
-# Contributing to Awesome Research Sources
+# Contributing to Awesome Papers
 
 Thanks for helping keep this list accurate. Changes arrive as pull requests, one topic per PR.
 
