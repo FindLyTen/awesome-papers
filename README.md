@@ -38,6 +38,7 @@ The list runs from the AI and computer-science research landscape, through marke
 
 - [Adobe Research](https://research.adobe.com/) — research programs and publications across AI, machine learning, document intelligence, and creative technologies.
 - [AI21 Labs Research](https://www.ai21.com/research/) — research posts and publications from AI21 Labs.
+- [Aleph Alpha Research](https://aleph-alpha.com/research/) — research notes and publications on trustworthy language models.
 - [Alibaba DAMO Academy](https://damo.alibaba.com/) — research hub for Alibaba's DAMO Academy.
 - [Amazon Science Publications](https://www.amazon.science/publications) — searchable research publications across Amazon Science topics.
 - [Anthropic Research](https://www.anthropic.com/research) — research posts and publications across alignment, economics, engineering, frontier red teaming, interpretability, societal impacts, and science.
@@ -49,6 +50,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Cohere Labs](https://cohere.com/research/open-science) — open-science research community, projects, and papers from Cohere Labs.
 - [Databricks Research](https://www.databricks.com/research) — searchable publications on AI and machine learning alongside distributed systems research.
 - [DeepSeek Research & News](https://www.deepseek.com/en/news/) — research posts, model releases, and technical reports from DeepSeek.
+- [Disney Research](https://www.disneyresearch.com/) — papers on graphics, animation, robotics, and interaction.
 - [Fujitsu AI Publications](https://global.fujitsu/en-global/technology/research/kozuchi-takane-tech-library/publications) — Fujitsu Research publications tagged to AI technology.
 - [Google DeepMind Research](https://deepmind.google/research/) — research areas, breakthroughs, projects, and stories from the lab.
 - [Google Research Publications](https://research.google/pubs/) — searchable publication catalogue across Google Research areas.
@@ -74,9 +76,11 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Salesforce AI Research Publications](https://www.salesforceairesearch.com/publications) — publication database from Salesforce AI Research.
 - [Samsung Research Publications](https://research.samsung.com/publications) — searchable publication catalogue with research-area and venue filters.
 - [Sea AI Lab](https://sail.sea.com/) — publications and projects on efficient training, NLP, and agent systems.
+- [Snap Research](https://research.snap.com/) — publications on computer vision, AR, and recommendation.
 - [Snap Research Publications](https://research.snap.com/publications.html) — papers across generative AI, recommendation, graph learning, language models, and AI systems.
 - [Sony AI](https://ai.sony/) — publications on robotics, gaming agents, and creative AI.
 - [Sony AI Publications](https://ai.sony/publications) — research papers from Sony AI across areas including gaming, imaging, robotics, and scientific discovery.
+- [Spotify Research](https://research.atspotify.com/) — papers on recommendation, audio, and machine learning for music.
 - [Spotify Research Publications](https://research.atspotify.com/?type=publications) — research papers on recommendation, personalization, music, and machine learning from Spotify.
 - [Stability AI Research Updates](https://stability.ai/news-updates?category=Research) — research papers, model studies, and research announcements from Stability AI.
 - [Tencent ARC Lab Publications](https://arc.tencent.com/en/publications) — papers from Tencent ARC Lab, including conference and journal publications.
@@ -96,6 +100,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [AIST Artificial Intelligence Research Center](https://www.airc.aist.go.jp/en/) — research teams, projects, seminars, and AI research updates from Japan's AIST.
 - [Alan Turing Institute Publications](https://www.turing.ac.uk/news/publications) — searchable research publications, software, and policy submissions from the UK institute.
 - [Apollo Research](https://www.apolloresearch.ai/research) — research papers and reports on AI alignment, model behavior, and oversight.
+- [BAAI](https://www.baai.ac.cn/english.html) — research institute publications and open model releases.
 - [BAIR Blog Archive](https://bair.berkeley.edu/blog/archive/) — research announcements and explainers from Berkeley AI Research.
 - [C4AI Publications](https://c4ai.inova.usp.br/pt/publicacoes/) — publication catalogue from the Center for Artificial Intelligence at the University of São Paulo.
 - [Cambridge Machine Learning Group](https://mlg.eng.cam.ac.uk/) — publications and research on probabilistic machine learning.
@@ -103,7 +108,9 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Carnegie Mellon Machine Learning Department](https://ml.cmu.edu/research/) — research areas and groups across the CMU machine learning department.
 - [CENIA Research and Publications](https://cenia.cl/investigacion/) — Chile's National Center for Artificial Intelligence, with research groups and a searchable publication list.
 - [Center for AI Safety (CAIS)](https://safe.ai/) — conceptual and technical research on risks and safety of advanced AI systems.
+- [CMU Language Technologies Institute](https://www.lti.cs.cmu.edu/) — publications on language technologies and speech.
 - [CMU Machine Learning Department](https://www.ml.cmu.edu/) — research and publications from Carnegie Mellon's machine learning department.
+- [Columbia NLP](https://www.cs.columbia.edu/nlp/) — publications on parsing, machine translation, and semantics.
 - [CSIRO AI Capabilities and Projects](https://www.csiro.au/en/research/technology-space/ai/our-ai-capabilities-and-projects) — AI research projects and publications from Australia's national science agency.
 - [DFKI NLP Publications](https://dfki-nlp.github.io/publication/) — papers and research artifacts from the German Research Center for Artificial Intelligence's NLP group.
 - [Edinburgh Institute for Machine Learning Publications](https://www.research.ed.ac.uk/en/organisations/institute-for-machine-learning/publications/) — University of Edinburgh research outputs filtered to the Institute for Machine Learning.
@@ -133,6 +140,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Princeton NLP Group](https://princeton-nlp.github.io/) — publications on language understanding, reasoning, and retrieval-augmented models.
 - [RIKEN Center for Advanced Intelligence Project](https://www.riken.jp/en/research/labs/aip/) — AI research results and projects from RIKEN AIP.
 - [SASH Research](https://www.aisafety.sg/research) — research publications and working papers on frontier AI risks and safety.
+- [Shanghai AI Laboratory](https://www.shlab.org.cn/) — publications and open models from a national AI research organization.
 - [Stanford AI Lab Research Groups](https://ai.stanford.edu/research-groups/) — directory of Stanford AI research groups across machine learning, vision, NLP, robotics, and related areas.
 - [Stanford CRFM](https://crfm.stanford.edu/) — foundation-model research and evaluations from Stanford's Center for Research on Foundation Models.
 - [Stanford HAI Research Publications](https://hai.stanford.edu/research/publications) — searchable research across AI, policy, society, safety, and related fields.
@@ -149,8 +157,10 @@ The list runs from the AI and computer-science research landscape, through marke
 - [AAAI Conference and Symposium Proceedings](https://aaai.org/aaai-publications/aaai-conference-proceedings/) — official archive for AAAI and related symposium proceedings.
 - [AAMAS 2026 Proceedings](https://www.ifaamas.org/Proceedings/aamas2026/) — proceedings of the International Conference on Autonomous Agents and Multiagent Systems.
 - [ACL Anthology](https://aclanthology.org/) — open library of papers in computational linguistics, speech, and natural language processing.
+- [ACL Rolling Review](https://aclrollingreview.org/) — rolling submission and review workflow for ACL venues.
 - [ACM Digital Library](https://dl.acm.org/) — computing research journals, conference proceedings, magazines, and books from ACM.
 - [ACM SIGGRAPH Publications](https://www.siggraph.org/inside-siggraph/publications/) — publication resources and conference-content links for graphics and interactive techniques.
+- [AISTATS](https://aistats.org/) — proceedings and papers from the AI and Statistics conference.
 - [arXiv — Artificial Intelligence (cs.AI)](https://arxiv.org/list/cs.AI/recent) — recent AI preprints; arXiv postings are not peer-reviewed by default.
 - [arXiv — Audio and Speech Processing (eess.AS)](https://arxiv.org/list/eess.AS/recent) — recent research on speech, audio, speech recognition, and synthesis.
 - [arXiv — Computation and Language (cs.CL)](https://arxiv.org/list/cs.CL/recent) — recent NLP and language technology preprints.
@@ -169,6 +179,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [arXiv — Statistical Machine Learning (stat.ML)](https://arxiv.org/list/stat.ML/recent) — machine learning research from the statistics archive.
 - [arXiv — Systems and Control (eess.SY)](https://arxiv.org/list/eess.SY/recent) — recent control, decision-making, and systems research related to robotics and learning.
 - [bioRxiv](https://www.biorxiv.org/) — life-sciences preprints, including computational biology and AI-for-science research.
+- [COLM](https://colmweb.org/) — conference on language modeling with open proceedings.
 - [COLM Proceedings](https://proceedings.colm.cc/) — proceedings archive for the Conference on Language Modeling.
 - [COLT Proceedings Archive](https://www.learningtheory.org/) — Association for Computational Learning archive linking past Conference on Learning Theory proceedings.
 - [CVF Open Access](https://openaccess.thecvf.com/menu) — open-access proceedings for computer vision conferences including CVPR, ICCV, and WACV.
@@ -176,6 +187,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [ECCV Proceedings](https://eccv.ecva.net/public/ProceedingsList) — official proceedings list for the European Conference on Computer Vision, published by Springer.
 - [eLife](https://elifesciences.org/) — open-access life-science journal with reviewed preprints.
 - [EuroSys](https://www.eurosys.org/) — proceedings and papers from the European Conference on Computer Systems.
+- [F1000Research](https://f1000research.com/) — open publishing with post-publication peer review.
 - [Hugging Face Daily Papers](https://huggingface.co/papers) — community-curated daily, weekly, and monthly papers, with links to related models and projects.
 - [ICAPS Proceedings](https://www.icaps-conference.org/proceedings/) — proceedings archive for the International Conference on Automated Planning and Scheduling and its predecessors.
 - [ICLR Proceedings](https://proceedings.iclr.cc/) — conference proceedings archive for the International Conference on Learning Representations.
@@ -191,6 +203,8 @@ The list runs from the AI and computer-science research landscape, through marke
 - [NDSS Symposium](https://www.ndss-symposium.org/) — papers and proceedings from the Network and Distributed System Security Symposium.
 - [NeurIPS Proceedings](https://proceedings.neurips.cc/) — proceedings archive for NeurIPS, including its datasets and benchmarks track.
 - [OpenReview](https://openreview.net/) — open-review platform used by conferences and journals to host submissions, reviews, and accepted papers.
+- [PeerJ](https://peerj.com/) — open-access journals in biology, medicine, and computer science.
+- [PLOS ONE](https://journals.plos.org/plosone/) — multidisciplinary open-access journal with open peer review.
 - [Proceedings of Machine Learning Research (PMLR)](https://proceedings.mlr.press/) — open proceedings for machine learning conferences and workshops.
 - [Robotics: Science and Systems Proceedings](https://roboticsproceedings.org/) — free proceedings archive for the RSS robotics conference.
 - [SciPost](https://scipost.org/) — open-access journals and public peer review for physics and related fields.
@@ -209,12 +223,14 @@ The list runs from the AI and computer-science research landscape, through marke
 - [arXiv-sanity lite](https://arxiv-sanity-lite.com/) — lightweight recommender over recent arXiv submissions.
 - [BASE](https://www.base-search.net/) — federated search across academic repositories and web resources.
 - [Connected Papers](https://www.connectedpapers.com/) — visual maps of papers related to a starting publication.
+- [Consensus](https://consensus.app/) — search engine that surfaces evidence from peer-reviewed papers.
 - [CORE](https://core.ac.uk/) — aggregator of open-access papers from repositories worldwide.
 - [Crossref Metadata Search](https://search.crossref.org/) — search scholarly metadata for articles, books, conference papers, datasets, and more.
 - [Elicit](https://elicit.com/) — semantic search across academic literature and tools for evidence extraction and literature reviews.
 - [Google Scholar](https://scholar.google.com/) — broad search across scholarly literature and citations.
 - [Internet Archive Scholar](https://scholar.archive.org/) — full-text search over preserved scholarly web content.
 - [Litmaps](https://www.litmaps.com/about/for-researchers) — citation-network maps for finding relevant papers and tracking new research.
+- [Open Library of Humanities](https://www.openlibhums.org/) — open-access humanities journals and publishing platform.
 - [OpenAIRE](https://www.openaire.eu/) — open-science graph of publications, datasets, and projects.
 - [OpenAIRE EXPLORE](https://explore.openaire.eu/) — open research search across linked publications, datasets, software, organizations, and grants.
 - [OpenAlex](https://openalex.org/) — open catalogue of research works, authors, institutions, and venues.
@@ -223,14 +239,17 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Papers with Code](https://paperswithcode.co/) — machine-learning papers connected to implementations, methods, research tasks, benchmarks, and datasets.
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/) — searchable biomedical literature citations for finding medical and health AI research.
 - [ResearchRabbit](https://www.researchrabbit.ai/) — citation and author maps for discovering papers related to a seed publication.
+- [SciELO](https://www.scielo.br/) — open-access journals and articles from Latin America and beyond.
 - [Semantic Scholar](https://www.semanticscholar.org/) — scholarly search with citation and related-paper discovery.
 - [Unpaywall](https://unpaywall.org/) — free index of legal open-access versions of scholarly articles.
 
 ## Datasets and data repositories
 
 - [AWS Open Data Registry](https://registry.opendata.aws/) — registry of large public datasets hosted on AWS.
+- [B2SHARE](https://b2share.eudat.eu/) — research data repository from the EUDAT collaborative.
 - [Canadian Open Neuroscience Platform](https://portal.conp.ca/) — open neuroscience datasets and analysis tools from Canadian and international researchers.
 - [The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/) — de-identified cancer imaging collections for medical imaging and AI research.
+- [COCO](https://cocodataset.org/) — object detection, segmentation, and captioning benchmark data.
 - [Common Crawl](https://commoncrawl.org/) — open web-scale crawls used for language-model and web research.
 - [DANDI Archive](https://dandiarchive.org/) — public archive for neurophysiology data, including electrophysiology, imaging, and behavioral time series.
 - [data.gov](https://data.gov/) — U.S. federal open data catalogue and APIs.
@@ -247,6 +266,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [IPUMS](https://www.ipums.org/) — harmonized census and survey microdata for social research.
 - [Kaggle Datasets](https://www.kaggle.com/datasets) — searchable community repository of datasets used in machine learning and data-science projects.
 - [Mendeley Data](https://data.mendeley.com/) — repository for citable research datasets tied to publications.
+- [Mozilla Common Voice](https://commonvoice.mozilla.org/) — community-contributed speech datasets across languages.
 - [OpenML](https://www.openml.org/) — open platform for datasets, machine learning tasks, experiments, and benchmark suites.
 - [OpenNeuro](https://openneuro.org/) — open repository of neuroscience datasets, including data used in computational and machine-learning research.
 - [OSF](https://osf.io/) — open platform for preregistrations, data, and study materials.
@@ -263,6 +283,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Arena Leaderboards](https://arena.ai/leaderboard) — crowdsourced model comparisons across tasks, based on human preference votes.
 - [Artificial Analysis](https://artificialanalysis.ai/) — independent model comparisons on quality, speed, and price.
 - [Artificial Analysis Leaderboards](https://artificialanalysis.ai/leaderboards/models) — model comparisons across intelligence, price, speed, latency, and context-window metrics.
+- [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) — leaderboard for tool and function calling by language models.
 - [BigCodeBench](https://bigcode-bench.github.io/) — benchmark for code generation with complex library and API calls.
 - [Epoch AI Benchmarks](https://epoch.ai/benchmarks) — capability trends and model comparisons across AI benchmarks.
 - [Google BIG-bench](https://github.com/google/BIG-bench) — collaborative benchmark suite for measuring and studying language-model capabilities.
@@ -280,6 +301,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [SWE-bench Leaderboards](https://www.swebench.com/) — evaluations of AI systems on real-world software issues collected from GitHub.
 - [Terminal-Bench](https://www.tbench.ai/) — leaderboard for AI agents completing realistic tasks in command-line environments.
 - [Vals AI](https://www.vals.ai/) — independent evaluations of language models on professional and domain tasks.
+- [WebArena](https://webarena.dev/) — benchmark for autonomous web agents in realistic environments.
 
 ## Models and research artifacts
 
@@ -290,11 +312,14 @@ The list runs from the AI and computer-science research landscape, through marke
 - [ModelScope](https://modelscope.cn/) — community hub for models and related artifacts across language, vision, audio, multimodal AI, and scientific applications.
 - [NVIDIA NGC Catalog](https://catalog.ngc.nvidia.com/?tab=model) — searchable collection of pretrained models, containers, SDKs, and other GPU-oriented AI artifacts.
 - [Ollama Library](https://ollama.com/library) — local model catalogue with quantization tags and manifests.
+- [ONNX Model Zoo](https://github.com/onnx/models) — collection of pretrained models in the ONNX format.
 - [OpenRouter](https://openrouter.ai/models) — catalogue of hosted models with pricing, context, and provider metadata.
 - [OpenXLab](https://openxlab.org.cn/) — open platform for sharing and searching AI models, datasets, and applications.
+- [PyTorch Hub](https://pytorch.org/hub/) — catalogue of pretrained PyTorch models with usage examples.
 - [Qwen](https://qwenlm.github.io/) — model releases, technical reports, and benchmarks from the Qwen team.
 - [Replicate](https://replicate.com/) — hosted catalogue of models and inference APIs.
 - [SEA-LION](https://sea-lion.ai/) — open multilingual model family and research project focused on Southeast Asian languages, datasets, and benchmarks.
+- [TensorFlow Hub](https://www.tensorflow.org/hub) — catalogue of reusable TensorFlow models and embeddings.
 - [Together AI Models](https://www.together.ai/models) — catalogue of open models with context, pricing, and serving options.
 
 ## Research firms and market intelligence
@@ -384,6 +409,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [GLEIF](https://www.gleif.org/en/lei-data) — legal entity identifier records and ownership data.
 - [Goldman Sachs Global Investment Research](https://www.goldmansachs.com/what-we-do/research.html) — market, company, and macroeconomic research across equity, fixed-income, currency, and commodity markets.
 - [IDEAS/RePEc](https://ideas.repec.org/) — large searchable index of economics papers, working-paper series, journals, books, authors, and institutions.
+- [IMF Data](https://data.imf.org/) — macroeconomic and financial statistics by country.
 - [IMF Publications](https://www.imf.org/en/Publications) — Working Papers, country reports, policy papers, and flagship economic and financial research.
 - [J.P. Morgan Global Research](https://www.jpmorgan.com/insights/research) — market and economic analysis spanning currencies, commodities, equities, technology, real estate, and other sectors.
 - [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) — factor returns and portfolio datasets widely used in empirical asset-pricing research.
@@ -395,8 +421,10 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Office of Financial Research](https://www.financialresearch.gov/) — U.S. financial-stability data and working papers.
 - [OpenBB](https://openbb.co/) — open-source research platform with market and fundamental data connectors.
 - [OpenCorporates](https://opencorporates.com/) — company registration data aggregated across jurisdictions.
+- [OpenFIGI](https://www.openfigi.com/) — free mapping of financial instruments to FIGI identifiers.
 - [QuantConnect](https://www.quantconnect.com/) — open backtesting platform with market and fundamental data.
 - [SEC EDGAR Search](https://www.sec.gov/edgar/search/) — primary-source filings and company disclosures for financial and corporate research.
+- [Treasury Fiscal Data](https://fiscaldata.treasury.gov/) — U.S. federal revenue, spending, and debt data with APIs.
 
 ## Mathematics and statistics
 
@@ -437,6 +465,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Active Thermochemical Tables](https://atct.anl.gov/) — evaluated, internally consistent thermochemical values with provenance and reaction-search tools.
 - [AFLOW](https://aflow.org/) — materials-property database and computational materials ecosystem.
 - [BindingDB](https://www.bindingdb.org/) — measured binding affinities between proteins and small molecules.
+- [Catalysis Hub](https://www.catalysis-hub.org/) — computational catalysis data and reaction energy references.
 - [ChEBI](https://www.ebi.ac.uk/chebi/) — curated database of chemical entities of biological interest.
 - [ChEMBL](https://www.ebi.ac.uk/chembl/) — manually curated database connecting bioactive molecules, chemical properties, targets, and drug-discovery data.
 - [ChemRxiv](https://chemrxiv.org/) — chemistry preprint server for early research papers shared before or alongside peer review.
@@ -456,6 +485,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [ClinicalTrials.gov](https://clinicaltrials.gov/) — registry and results database for clinical research studies conducted around the world.
 - [ClinicalTrials.gov API](https://clinicaltrials.gov/data-api/about-api) — structured access to trial registrations and results.
 - [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) — clinical interpretations of genomic variants.
+- [dbSNP](https://www.ncbi.nlm.nih.gov/snp/) — database of short genetic variants and their alleles.
 - [DepMap Portal](https://depmap.org/portal/) — cancer cell-line dependency, molecular profiling, and perturbation data with interactive analysis and downloads.
 - [ECDC Surveillance Atlas](https://www.ecdc.europa.eu/en/surveillance-atlas-infectious-diseases) — European infectious-disease surveillance maps, charts, and country-level data.
 - [EMBL-EBI Resources](https://www.ebi.ac.uk/) — entry point to European bioinformatics databases and tools for molecular biology, genomics, proteins, and related research.
@@ -467,11 +497,13 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Human Cell Atlas](https://www.humancellatlas.org/) — single-cell reference maps of human tissues and organs.
 - [Human Protein Atlas](https://www.proteinatlas.org/) — open research resource on human protein expression and localization across tissues, cells, and disease contexts.
 - [IHME Global Burden of Disease Results](https://vizhub.healthdata.org/gbd-results/) — explore estimates of disease burden, causes of death, risk factors, and health metrics by place and time.
+- [MetaboLights](https://www.ebi.ac.uk/metabolights/) — metabolomics experiments with raw and processed data.
 - [NCBI Gene Expression Omnibus (GEO)](https://www.ncbi.nlm.nih.gov/geo/) — public repository of functional genomics studies and gene-expression datasets.
 - [NCBI Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra) — archive of high-throughput sequencing data supporting genomics and computational-biology research.
 - [NCI Genomic Data Commons](https://portal.gdc.cancer.gov/) — U.S. National Cancer Institute portal for harmonized cancer genomics and clinical datasets.
 - [NHGRI-EBI GWAS Catalog](https://www.ebi.ac.uk/gwas/) — curated genome-wide association studies, trait associations, and downloadable summary statistics.
 - [OpenFDA](https://open.fda.gov/) — APIs for FDA adverse events, recalls, and product data.
+- [PRIDE](https://www.ebi.ac.uk/pride/) — proteomics data repository with identification and quantification results.
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/) — NIH open chemistry database covering compounds, structures, properties, bioactivity, and safety information.
 - [RCSB Protein Data Bank](https://www.rcsb.org/) — archive and tools for exploring three-dimensional structures of proteins and other biological macromolecules.
 - [Reactome](https://reactome.org/) — curated, open-access pathway knowledgebase for molecular reactions and biological processes.
@@ -514,10 +546,12 @@ The list runs from the AI and computer-science research landscape, through marke
 - [GLODAP](https://glodap.info/) — quality-controlled, internally consistent global ocean carbon and biogeochemical data products.
 - [HydroSHEDS](https://www.hydrosheds.org/) — global hydrography, river network, watershed, and hydrological datasets for research and GIS.
 - [NASA Earthdata Search](https://search.earthdata.nasa.gov/) — discovery and access portal for NASA Earth-observation data across climate, atmosphere, oceans, land, and other Earth-science areas.
+- [NASA FIRMS](https://firms.modaps.eosdis.nasa.gov/) — near-real-time fire and thermal-anomaly detections.
 - [NASA GES DISC](https://disc.gsfc.nasa.gov/) — NASA Earth-science data archive and analysis tools.
 - [NASA Worldview](https://worldview.earthdata.nasa.gov/) — interactive browse of near-real-time satellite imagery.
 - [Natural Earth](https://www.naturalearthdata.com/) — public-domain vector and raster map data at multiple scales.
 - [NOAA NCEI Data Search](https://www.ncei.noaa.gov/access/search/) — searchable archive of historical weather, climate, ocean, and environmental data from NOAA.
+- [NOAA Tides and Currents](https://tidesandcurrents.noaa.gov/) — tide, current, and sea-level observations from U.S. stations.
 - [NOAA World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database) — quality-controlled historical and contemporary ocean profile measurements for climate and marine research.
 - [NSIDC Data](https://nsidc.org/data) — datasets and tools for snow, ice, glaciers, permafrost, and other cryosphere research.
 - [Ocean Observatories Initiative Data Access](https://oceanobservatories.org/data-access/) — search, visualize, and download physical, chemical, geological, and biological observations from instrumented ocean arrays.
@@ -541,6 +575,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Climate TRACE Data](https://climatetrace.org/data) — downloadable greenhouse-gas emissions estimates and geospatial data by facility, sector, and region.
 - [Ember Yearly Electricity Data](https://ember-energy.org/data/yearly-electricity-data/) — country-level electricity generation, capacity, and emissions data for power-sector analysis.
 - [Energy Institute Statistical Review](https://www.energyinst.org/statistical-review) — world energy production, consumption, and emissions statistics.
+- [energydata.info](https://energydata.info/) — open energy datasets from development and infrastructure projects.
 - [ENTSO-E Transparency Platform](https://transparency.entsoe.eu/) — European electricity-system data on generation, load, transmission, and market operations.
 - [ENTSOG Transparency Platform](https://transparency.entsog.eu/) — European gas transmission, flow, and capacity data.
 - [Global Carbon Atlas](https://globalcarbonatlas.org/) — maps and datasets on fossil-fuel and land-use carbon emissions and the global carbon cycle.
@@ -549,6 +584,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [IEA Data and Statistics](https://www.iea.org/data-and-statistics) — international energy statistics and indicators covering supply, demand, prices, and emissions.
 - [IRENASTAT](https://pxweb.irena.org/pxweb/en/IRENASTAT/) — International Renewable Energy Agency query tool for renewable capacity, generation, finance, and heat statistics.
 - [National Laboratory of the Rockies](https://www.nlr.gov/) — renewable-energy and materials research, datasets, and technical reports.
+- [Open Power System Data](https://open-power-system-data.org/) — open electricity-system data packages and documentation.
 - [OpenEI](https://openei.org/) — open energy datasets, information, and tools from NREL.
 - [U.S. Energy Information Administration Open Data](https://www.eia.gov/opendata/) — downloadable energy statistics and APIs covering fuels, electricity, prices, and energy markets.
 - [UNFCCC Greenhouse Gas Data Interface](https://di.unfccc.int/) — national greenhouse-gas inventory and emissions data submitted under the UN climate framework.
@@ -560,11 +596,13 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Afrobarometer Data](https://www.afrobarometer.org/data/) — public opinion survey datasets on democracy, governance, livelihoods, and other issues across Africa.
 - [Arab Barometer](https://www.arabbarometer.org/) — survey data on attitudes and governance in the Arab world.
 - [CESSDA Data Catalogue](https://www.cessda.eu/Tools/Data-Catalogue) — search metadata for European social-science collections across countries, methods, and study periods.
+- [CSES](https://cses.org/) — comparative electoral-systems survey data and modules.
 - [Eurobarometer](https://europa.eu/eurobarometer/surveys/browse/all) — European public-opinion survey data and reports.
 - [European Social Survey Data Portal](https://ess.sikt.no/en/) — cross-national survey data on attitudes, beliefs, and behavior across European countries and survey rounds.
 - [General Social Survey](https://gss.norc.org/) — U.S. survey data on social and demographic attitudes since 1972.
 - [ICPSR](https://www.icpsr.umich.edu/sites/ICPSR/find-data) — archive of social and behavioral science datasets across economics, education, health, politics, and other subjects.
 - [IPUMS International](https://www.ipums.org/projects/ipums-international) — harmonized census and survey microdata for population, social-science, and health research.
+- [ISSP](https://issp.org/) — cross-national survey data on social science topics.
 - [Latinobarómetro](https://www.latinobarometro.org/) — public-opinion survey data across Latin America.
 - [Numbeo](https://www.numbeo.com/cost-of-living/) — crowdsourced cost-of-living and quality-of-life indicators.
 - [OECD Data Explorer](https://data-explorer.oecd.org/) — searchable international statistics on economies, society, education, health, trade, and public policy.
@@ -575,6 +613,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [V-Dem Dataset](https://www.v-dem.net/data/the-v-dem-dataset/) — downloadable indicators and codebooks for comparative research on democracy and political institutions.
 - [World Bank Microdata Library](https://microdata.worldbank.org/home/) — catalog of survey and research datasets from the World Bank and partner organizations.
 - [World Bank Open Data](https://data.worldbank.org/) — country-level indicators on development, population, environment, health, and the economy.
+- [World Inequality Database](https://wid.world/) — distributional national accounts on income and wealth inequality.
 - [World Values Survey](https://www.worldvaluessurvey.org/) — cross-national survey data on values and beliefs.
 - [World Values Survey Data and Documentation](https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp) — downloadable international survey data on values, beliefs, and social change.
 
@@ -582,6 +621,7 @@ The list runs from the AI and computer-science research landscape, through marke
 
 - [AfricanLII](https://africanlii.org/) — African case law and legislation through the LII network.
 - [BAILII](https://www.bailii.org/) — British and Irish legal information with case and statute search.
+- [Caselaw Access Project](https://case.law/) — full historical corpus of U.S. court decisions with bulk access.
 - [Cornell Legal Information Institute (LII)](https://www.law.cornell.edu/) — public legal reference and research resources, including U.S. statutes, regulations, cases, and the Wex legal encyclopedia.
 - [CourtListener](https://www.courtlistener.com/) — free legal research portal with U.S. court opinions, dockets, judges, citation data, and oral arguments in the RECAP archive.
 - [CURIA](https://curia.europa.eu/) — case law of the Court of Justice of the European Union.
@@ -661,6 +701,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [eHRAF World Cultures](https://ehrafworldcultures.yale.edu/cultures) — ethnographic source collection for cross-cultural research; access may depend on institutional subscription.
 - [Europeana](https://www.europeana.eu/) — aggregated digitized collections from European cultural heritage institutions.
 - [Gallica](https://gallica.bnf.fr/) — digitized books, maps, and periodicals from the Bibliothèque nationale de France.
+- [Google Books Ngram Viewer](https://books.google.com/ngrams) — frequency charts of phrases across digitized books.
 - [HathiTrust](https://www.hathitrust.org/) — digitized library corpus for text and book-history research.
 - [iDAI.objects Arachne](https://arachne.dainst.org/) — searchable object and image database from the German Archaeological Institute and the University of Cologne.
 - [National Archives Catalog](https://catalog.archives.gov/) — descriptions and digitized records from U.S. federal archives.
