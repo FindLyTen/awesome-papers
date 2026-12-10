@@ -148,6 +148,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Shanghai AI Laboratory](https://www.shlab.org.cn/) — publications and open models from a national AI research organization.
 - [Stanford AI Lab Research Groups](https://ai.stanford.edu/research-groups/) — directory of Stanford AI research groups across machine learning, vision, NLP, robotics, and related areas.
 - [Stanford CRFM](https://crfm.stanford.edu/) — foundation-model research and evaluations from Stanford's Center for Research on Foundation Models.
+- [Stanford HAI](https://hai.stanford.edu/) — interdisciplinary research and policy work on human-centered AI.
 - [Stanford HAI Research Publications](https://hai.stanford.edu/research/publications) — searchable research across AI, policy, society, safety, and related fields.
 - [Technology Innovation Institute Publications](https://www.tii.ae/publications?p_centre=1) — searchable papers, reports, and other outputs from TII research centers, including AI and digital science.
 - [Tsinghua T-STAR Lab](https://collegeai.tsinghua.edu.cn/en/Research/Research_Groups/T_STAR_Lab.htm) — research and representative publications on safe and trustworthy AI.
@@ -299,6 +300,7 @@ The list runs from the AI and computer-science research landscape, through marke
 
 ## Benchmarks and evaluation leaderboards
 
+- [AgentBench](https://github.com/THUDM/AgentBench) — benchmark suite for evaluating LLM agents across environments.
 - [Aider LLM Leaderboards](https://aider.chat/docs/leaderboards/) — coding-agent evaluations on code editing and repository tasks.
 - [AlpacaEval](https://tatsu-lab.github.io/alpaca_eval/) — automatic LLM-judge evaluation of instruction-following models.
 - [ARC Prize](https://arcprize.org/leaderboard) — leaderboard for the Abstraction and Reasoning Corpus (ARC-AGI).
@@ -307,22 +309,27 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Artificial Analysis Leaderboards](https://artificialanalysis.ai/leaderboards/models) — model comparisons across intelligence, price, speed, latency, and context-window metrics.
 - [Berkeley Function Calling Leaderboard](https://gorilla.cs.berkeley.edu/leaderboard.html) — leaderboard for tool and function calling by language models.
 - [BigCodeBench](https://bigcode-bench.github.io/) — benchmark for code generation with complex library and API calls.
+- [Epoch AI](https://epoch.ai/) — data and analysis on compute, model scaling, and AI trends.
 - [Epoch AI Benchmarks](https://epoch.ai/benchmarks) — capability trends and model comparisons across AI benchmarks.
 - [Google BIG-bench](https://github.com/google/BIG-bench) — collaborative benchmark suite for measuring and studying language-model capabilities.
 - [HELM](https://crfm.stanford.edu/helm/) — Stanford CRFM's reproducible, transparent evaluation framework and leaderboards for foundation models.
 - [Humanity's Last Exam](https://lastexam.ai/) — expert-written benchmark of difficult multilingual questions.
+- [Inspect AI](https://inspect.aisi.org.uk/) — open framework for writing and running model evaluations.
 - [LiveBench](https://livebench.ai/) — frequently updated benchmark and leaderboard for evaluating language-model capabilities.
 - [LiveCodeBench](https://livecodebench.github.io/) — contamination-free coding benchmark built from recent contest problems.
 - [MathArena](https://matharena.ai/) — live math-competition evaluations of frontier models.
 - [METR Time Horizons](https://metr.org/time-horizons/) — task-duration estimates for evaluating how long AI agents can complete software and research tasks reliably.
+- [MLCommons](https://mlcommons.org/) — consortium benchmarks and datasets for machine learning.
 - [MLCommons Benchmarks](https://mlcommons.org/benchmarks/) — community benchmark programs for measuring AI and machine learning systems.
 - [MTEB Leaderboard](https://huggingface.co/spaces/mteb/leaderboard) — embeddings benchmark across retrieval, classification, and clustering tasks.
 - [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) — Hugging Face evaluations and rankings for open language models.
+- [OpenAI Evals](https://github.com/openai/evals) — framework and registry of evaluations for language models.
 - [OpenCompass CompassRank](https://rank.opencompass.org.cn/home) — model evaluation leaderboards from the OpenCompass project at Shanghai AI Laboratory.
 - [SEA-HELM Leaderboard](https://leaderboard.sea-lion.ai/detailed/EN?showClosedSourceModels=true&showInstructModels=true&showReasoningModels=false) — evaluations of language models across Southeast Asian languages and regional tasks.
 - [SimpleBench](https://simple-bench.com/) — benchmark of everyday reasoning questions for language models.
 - [SWE-bench Leaderboards](https://www.swebench.com/) — evaluations of AI systems on real-world software issues collected from GitHub.
 - [Terminal-Bench](https://www.tbench.ai/) — leaderboard for AI agents completing realistic tasks in command-line environments.
+- [ToolBench](https://github.com/OpenBMB/ToolBench) — benchmark for tool use and API calling by language models.
 - [Vals AI](https://www.vals.ai/) — independent evaluations of language models on professional and domain tasks.
 - [WebArena](https://webarena.dev/) — benchmark for autonomous web agents in realistic environments.
 
@@ -375,7 +382,9 @@ The list runs from the AI and computer-science research landscape, through marke
 - [Eurasia Group](https://www.eurasiagroup.net/) — political-risk analysis and geopolitical research for companies, investors, and public-sector decision-makers.
 - [Graphika Reports](https://www.graphika.com/reports) — network analysis and research on online influence operations, digital threats, and information ecosystems.
 - [Kharon](https://www.kharon.com/about) — risk-intelligence data and analysis on sanctions, export controls, financial crime, forced labor, and supply-chain exposure.
+- [NIST AI](https://www.nist.gov/artificial-intelligence) — standards, frameworks, and evaluations for trustworthy AI.
 - [OCCRP](https://www.occrp.org/) — cross-border investigative reporting and leaked-record archives.
+- [OECD AI Policy Observatory](https://oecd.ai/) — policy database and indicators on AI governance.
 - [OFAC Sanctions List Service](https://sanctionslist.ofac.treas.gov/) — official U.S. Treasury sanctions lists and updates.
 - [OpenSanctions](https://www.opensanctions.org/) — consolidated sanctions, PEP, and watchlist data for screening.
 - [RANE Worldview](https://worldview.ranenetwork.com/) — geopolitical intelligence and forecasts, continuing the Stratfor Worldview service.
@@ -383,6 +392,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [S-RM Insights](https://www.s-rminform.com/insights) — research and briefings on cyber security, corporate investigations, strategic intelligence, and global risk.
 - [SIPRI](https://www.sipri.org/) — arms transfers, military expenditure, and conflict data.
 - [UCDP](https://ucdp.uu.se/) — organized-violence event and fatality datasets.
+- [UK AI Safety Institute](https://www.aisi.gov.uk/) — evaluations, research, and technical reports on frontier AI safety.
 - [Verisk Maplecroft Insights](https://www.maplecroft.com/resources/insights/) — country, political, climate, human-rights, and supply-chain risk analysis and data.
 
 ### Macro and financial-market research
@@ -534,6 +544,7 @@ The list runs from the AI and computer-science research landscape, through marke
 - [OpenFDA](https://open.fda.gov/) — APIs for FDA adverse events, recalls, and product data.
 - [PRIDE](https://www.ebi.ac.uk/pride/) — proteomics data repository with identification and quantification results.
 - [PubChem](https://pubchem.ncbi.nlm.nih.gov/) — NIH open chemistry database covering compounds, structures, properties, bioactivity, and safety information.
+- [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) — full-text archive of biomedical and life-science articles.
 - [RCSB Protein Data Bank](https://www.rcsb.org/) — archive and tools for exploring three-dimensional structures of proteins and other biological macromolecules.
 - [Reactome](https://reactome.org/) — curated, open-access pathway knowledgebase for molecular reactions and biological processes.
 - [STRING](https://string-db.org/) — protein-protein interaction networks with confidence scores.
